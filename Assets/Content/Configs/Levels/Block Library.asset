@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b1824e0d5e8812948bb8d69add3d606f, type: 3}
+  m_Name: Block Library
+  m_EditorClassIdentifier: Assembly-CSharp::Radial.Gameplay.BlockLibrary
+  _blocks:
+  - _id: fragment-wall
+    _prefab: {fileID: 7918017947494660443, guid: 76a5c4e58f513c742a1ec586e721096d, type: 3}
+    _difficulty: 0
+    _bottom: -3.3675
+    _top: 3.3675
+    _marginBelow: 0
+    _marginAbove: 0
+    _motionReferenceDistance: 8
+  - _id: brackets-and-balls
+    _prefab: {fileID: 5545141313458717453, guid: e142d5e5993056e438b38834ce444d0b, type: 3}
+    _difficulty: 1
+    _bottom: -3.15665
+    _top: 3.15
+    _marginBelow: 0.35
+    _marginAbove: 0
+    _motionReferenceDistance: 19
+  - _id: moving-walls
+    _prefab: {fileID: 4708488977024993376, guid: dbc94092b0767374d9257f4adf8997e7, type: 3}
+    _difficulty: 1
+    _bottom: -1.835
+    _top: 1.835
+    _marginBelow: 0
+    _marginAbove: 0
+    _motionReferenceDistance: 30

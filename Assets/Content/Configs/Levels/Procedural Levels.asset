@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d121add477d690d4f9d38eb827d0935f, type: 3}
+  m_Name: Procedural Levels
+  m_EditorClassIdentifier: Assembly-CSharp::Radial.Gameplay.ProceduralLevelSettings
+  _library: {fileID: 11400000, guid: eca845652a6252c48a2fed66b7113868, type: 2}
+  _templates:
+  - _name: Template A
+    _slots: 000000000100000000000000
+  - _name: Template B
+    _slots: 010000000000000001000000
+  _startPosition: {x: 0, y: 0, z: 0}
+  _leadIn: 4.6325
+  _blockSpacing: 4.5
+  _leadOut: 3.165
+  _blockDepth: -0.15
+  _finishDepth: 0.25
